@@ -17,7 +17,7 @@
         <tbody>    
             {% for p in projets %}      
             <tr>        
-                <td><a href="{% url 'taches:projet_detail' p.pk %}" class="fw-semibold text-decoration-none">{{ p    .nom }}</a></td>        
+                <td><a href="{% url 'taches:projet_detail' p.pk %}" class="fw-semibold text-decoration-none">{{ p.nom }}</a></td>        
                 <td class="text-muted">{{ p.description|truncatechars:70 }}</td>        
                 <td>{{ p.nb_terminees }} / {{ p.nb_taches }} terminée(s)</td>        
                 <td class="text-end"><a class="btn btn-sm btn-outline-secondary" href="{% url 'taches:projet_detail' p.pk %}">Voir</a>          

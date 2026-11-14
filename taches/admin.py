@@ -1,9 +1,5 @@
-
 from django.contrib import admin
-from .models import Tache
+from .models import Projet, Tache
 
+admin.site.register(Projet)
 admin.site.register(Tache)
-=======
-from django.contrib import admin
-
-# Register your models here.

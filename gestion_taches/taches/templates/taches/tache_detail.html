@@ -7,7 +7,7 @@
         <span class="badge text-bg-{{ object.badge_priorite }}">Priorité {{ object.get_priorite_display|lower }}</span>    
     </p>    
 <p class="text-muted mb-1">Projet :<a href="{% url 'taches:projet_detail' object.projet.pk %}">{{ object.projet.nom }}</a></p>    
-<p class="text-muted small">Créée le {{ object.date_creation|date:"d/m/Y H:i" }} · modifiée le {{ obj    ect.date_modification|date:"d/m/Y H:i" }}</p>    
+<p class="text-muted small">Créée le {{ object.date_creation|date:"d/m/Y H:i" }} · modifiée le {{ object.date_modification|date:"d/m/Y H:i" }}</p>    
 <hr>    
     <p>{{ object.description|default:"Aucune description."|linebreaksbr }}</p>
 </div>  
